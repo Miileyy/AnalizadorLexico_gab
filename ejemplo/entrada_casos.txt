@@ -1,0 +1,18 @@
+﻿{
+  "ok_str"     : "Gabriela Vera",
+  "ok_empty"   : "",
+  "ok_num"     : "12345",
+  "ok_true"    : TrUe,
+  "ok_false"   : FALSE,
+  "ok_null"    : Null,
+  "ok_arr"     : [ "A1", "0", "B_99", "XYZ", "42" ],
+  "ok_obj"     : { "k1": "Val", "n": "7" }
+}
+
+{ "err_bad_start" : "*gabriela", "err_num_mixed" : "12x",
+"err_ident" : Maybe,
+"err_unclosed" : "no_cierra
+"after_unclosed" : "ok",
+$ : "oops",
+"end_str" : "Fin"
+}

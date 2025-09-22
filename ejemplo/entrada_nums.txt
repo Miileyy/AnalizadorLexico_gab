@@ -1,0 +1,18 @@
+﻿{
+  "i1": "0",
+  "i2": "123",
+  "s1": "-0",
+  "s2": "+42",
+  "d1": "12.5",
+  "d2": "-0.7",
+  "E1": "6E10",
+  "E2": "-2.3e-4",
+  "bad1": "95.",         # decimal sin dígitos
+  "bad2": "95.E",        # exponente sin dígitos
+  "bad3": "2e",          # exponente sin dígitos
+  "bad4": "2E+",         # signo sin dígitos
+  "bad5": "12x",         # letra
+  "bad6": ".5",          # sin parte entera
+  "bad7": "+",           # solo signo
+  "mix":  "89.8 -e a2"   # espacios y letras
+}
